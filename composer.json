@@ -1,6 +1,7 @@
 {
   "name": "pccomponentes/migration",
   "description": "Simple migration system with symfony console commands",
+  "abandoned": true,
   "authors": [
     {
       "name": "Juan G. Rodríguez Carrión"
